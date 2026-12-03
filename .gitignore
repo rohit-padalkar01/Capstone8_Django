@@ -1,0 +1,9 @@
+.venv/
+db.sqlite3
+db.sqlite3-*
+__pycache__/
+*.py[cod]
+.env
+.django-secret-key
+.vscode/
+.DS_Store
